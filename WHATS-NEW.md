@@ -4,6 +4,7 @@ Your existing shows open as they are. Everything below can be typed on the comma
 
 ## Newest update
 
+- **Copy cues out of an FLX show.** Tools → Other shows now opens `.zos` files too, and one button ticks just the cues you don't have.
 - **Safer output.** Only Light Spark itself can send DMX through its output, not a website or another program on the same computer.
 - **Licences are checked properly.** They still work with no internet, so losing the Wi-Fi never turns your lights off.
 - **Updates come from a new place.** There's nothing to do: this update moves you over.
