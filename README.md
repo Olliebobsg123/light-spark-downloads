@@ -1,6 +1,6 @@
 # Light Spark downloads
 
-Light Spark is a lighting console for Mac, Windows and Linux, with a live 3D stage.
+Light Spark is a lighting console for Mac and Windows, with a live 3D stage.
 
 **[Download it from the website](https://light-spark-website-three.vercel.app/#download)**, or from [the newest release](https://github.com/Olliebobsg123/light-spark-downloads/releases/tag/latest-build) here.
 
