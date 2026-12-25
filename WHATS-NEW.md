@@ -2,6 +2,12 @@
 
 Your existing shows open as they are. Everything below can be typed on the command line, found on the Tools page, or both. Type `help` for the full list.
 
+## Newest update
+
+- **Safer output.** Only Light Spark itself can send DMX through its output, not a website or another program on the same computer.
+- **Licences are checked properly.** They still work with no internet, so losing the Wi-Fi never turns your lights off.
+- **Updates come from a new place.** There's nothing to do: this update moves you over.
+
 ## Running a show
 
 - **USB DMX reconnects by itself.** Knock the cable out and Light Spark warns you, then carries on within a second or two of it going back in, even in a different USB socket.
